@@ -1,0 +1,38 @@
+[
+  {
+    "title": "Campus Connect",
+    "category": "Full-stack App",
+    "summary": "A student collaboration hub with project rooms, resource sharing, and announcement workflows.",
+    "description": "Built role-based dashboards, reusable API services, and search filters for academic teams.",
+    "tech": ["React", "Express", "MongoDB"],
+    "year": "2026",
+    "status": "Live Demo",
+    "impact": "Reduced project coordination overhead for student teams.",
+    "repo": "https://github.com/yourusername/campus-connect",
+    "demo": "https://example.com/campus-connect"
+  },
+  {
+    "title": "SkillTrack",
+    "category": "Dashboard",
+    "summary": "A personal learning tracker that maps skills, goals, and weekly progress.",
+    "description": "Designed a compact dashboard with progress metrics, goal history, and project evidence.",
+    "tech": ["JavaScript", "Node.js", "PostgreSQL"],
+    "year": "2025",
+    "status": "Case Study",
+    "impact": "Helped learners convert vague goals into trackable weekly milestones.",
+    "repo": "https://github.com/yourusername/skilltrack",
+    "demo": "https://example.com/skilltrack"
+  },
+  {
+    "title": "ShopLite API",
+    "category": "Backend",
+    "summary": "A REST API for inventory, cart, and checkout flows with clean service boundaries.",
+    "description": "Implemented product CRUD, validation, pagination, and environment-driven configuration.",
+    "tech": ["Express", "MongoDB", "JWT"],
+    "year": "2025",
+    "status": "Open Source",
+    "impact": "Created a reusable backend foundation for small ecommerce experiments.",
+    "repo": "https://github.com/yourusername/shoplite-api",
+    "demo": "https://example.com/shoplite-api"
+  }
+]

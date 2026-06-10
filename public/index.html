@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Full-stack Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Portfolio home">YN</a>
+      <nav aria-label="Primary navigation">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Full-stack Developer</p>
+          <h1>Your Name</h1>
+          <p class="intro">
+            I build responsive web experiences, clean APIs, and database-backed
+            products that feel fast, useful, and maintainable.
+          </p>
+          <div class="actions">
+            <a class="button primary" href="#projects">View projects</a>
+            <a class="button secondary" href="mailto:hello@example.com">Email me</a>
+          </div>
+        </div>
+        <div class="hero-panel" aria-label="Developer profile snapshot">
+          <div class="terminal-bar">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <pre><code>const developer = {
+  stack: ["React", "Node", "MongoDB"],
+  focus: "usable products",
+  status: "building"
+};</code></pre>
+        </div>
+      </section>
+
+      <section class="stats-band" id="stats" aria-label="Profile statistics"></section>
+
+      <section class="section" id="projects">
+        <div class="section-heading">
+          <p class="eyebrow">Selected Work</p>
+          <h2>Projects powered by an API</h2>
+        </div>
+        <div class="project-grid" id="projectGrid" aria-live="polite"></div>
+      </section>
+
+      <section class="section split" id="skills">
+        <div>
+          <p class="eyebrow">Toolkit</p>
+          <h2>Skills for shipping complete products</h2>
+        </div>
+        <div class="skill-list" id="skillList"></div>
+      </section>
+
+      <section class="section contact" id="contact">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>Let us build something useful.</h2>
+          <p id="availability"></p>
+        </div>
+        <a class="button primary" href="mailto:hello@example.com">Start a conversation</a>
+      </section>
+    </main>
+
+    <footer>
+      <span>Built with HTML, CSS, JavaScript, Express, and MongoDB.</span>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
